@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Leia – Fotos</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Dashboard Leia</h1>
+    <p class="subtitle">Fotos — encontre e remova fotos desfocadas ou duplicadas</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <form id="upload-form">
+        <input id="file-input" type="file" accept="image/*" multiple>
+        <button type="submit">Enviar fotos</button>
+        <span id="upload-status" class="status"></span>
+      </form>
+    </section>
+
+    <section class="panel controls">
+      <label>
+        Limite de nitidez
+        <input id="blur-threshold" type="number" value="100" min="0" step="10">
+      </label>
+      <button id="scan-btn">Analisar fotos</button>
+      <span id="scan-status" class="status"></span>
+    </section>
+
+    <section class="panel actions">
+      <button id="delete-btn" disabled>Excluir selecionadas</button>
+    </section>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
