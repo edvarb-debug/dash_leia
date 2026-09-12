@@ -1,0 +1,18 @@
+{
+  "name": "dash-leia-mcp-server",
+  "version": "1.0.0",
+  "description": "Servidor MCP do dash_leia — expõe ferramentas para criar, listar, atualizar e resumir KPIs do dashboard.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/smoke-test.js"
+  },
+  "keywords": ["mcp", "dashboard", "kpi"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.6.2"
+  }
+}

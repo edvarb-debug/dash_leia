@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dash-leia": {
+      "command": "node",
+      "args": ["mcp-server/index.js"]
+    }
+  }
+}
